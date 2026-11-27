@@ -1,0 +1,15 @@
+/*
+Theme Name: Duke Ahn MD
+Theme URI: https://dukeahnmd.com/
+Description: Custom classic WordPress theme for Duke Ahn MD. Initial theme foundation; homepage reconstruction is pending.
+Version: 0.1.0
+Requires at least: 6.3
+Tested up to: 7.1.5
+Requires PHP: 8.5
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: dukeahnmd
+Tags: custom-logo, custom-menu, featured-images, translation-ready
+*/
+
+/* Front-end styles are maintained in assets/css/main.css and enqueued via PHP. */

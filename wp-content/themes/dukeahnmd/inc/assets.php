@@ -1,0 +1,52 @@
+<?php
+/**
+ * Front-end asset loading.
+ *
+ * @package DukeAhnMD
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+/**
+ * Use the asset modification time to invalidate browser caches during development.
+ *
+ * @param string $relative_path Asset path relative to the theme directory.
+ * @return string Asset version, falling back to the theme version.
+ */
+function dukeahnmd_asset_version( $relative_path ) {
+	$path = get_theme_file_path( $relative_path );
+
+	if ( is_file( $path ) ) {
+		return (string) filemtime( $path );
+	}
+
+	return wp_get_theme()->get( 'Version' );
+}
+
+/**
+ * Enqueue local CSS and dependency-free JavaScript using the WordPress APIs.
+ *
+ * @return void
+ */
+function dukeahnmd_enqueue_assets() {
+	wp_enqueue_style(
+		'dukeahnmd-main',
+		get_theme_file_uri( '/assets/css/main.css' ),
+		array(),
+		dukeahnmd_asset_version( '/assets/css/main.css' )
+	);
+
+	wp_enqueue_script(
+		'dukeahnmd-navigation',
+		get_theme_file_uri( '/assets/js/navigation.js' ),
+		array(),
+		dukeahnmd_asset_version( '/assets/js/navigation.js' ),
+		array(
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		)
+	);
+}
+add_action( 'wp_enqueue_scripts', 'dukeahnmd_enqueue_assets' );
