@@ -85,3 +85,27 @@ function dukeahnmd_enqueue_assets() {
 	}
 }
 add_action( 'wp_enqueue_scripts', 'dukeahnmd_enqueue_assets' );
+
+/**
+ * Use the original published favicon unless a WordPress Site Icon is set.
+ *
+ * The reference site's favicon and ProHealth logo are the same image.
+ *
+ * @return void
+ */
+function dukeahnmd_favicon() {
+	if ( has_site_icon() ) {
+		return;
+	}
+
+	$favicon_url = add_query_arg(
+		'ver',
+		dukeahnmd_asset_version( '/assets/images/prohealth-logo.png' ),
+		get_theme_file_uri( '/assets/images/prohealth-logo.png' )
+	);
+	?>
+	<link rel="icon" type="image/png" href="<?php echo esc_url( $favicon_url ); ?>">
+	<link rel="apple-touch-icon" href="<?php echo esc_url( $favicon_url ); ?>">
+	<?php
+}
+add_action( 'wp_head', 'dukeahnmd_favicon', 99 );
