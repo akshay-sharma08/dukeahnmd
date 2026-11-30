@@ -26,15 +26,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 				?>
 			</nav>
 		<?php endif; ?>
-		<p class="site-copyright">
-			<?php
-			printf(
-				/* translators: 1: Current year, 2: Site name. */
-				esc_html__( 'Copyright © %1$s %2$s. All rights reserved.', 'dukeahnmd' ),
-				esc_html( wp_date( 'Y' ) ),
-				esc_html( get_bloginfo( 'name' ) )
-			);
-			?>
-		</p>
+		<p class="site-copyright">Copyright © 2016 Dr. Duke Ahn All Rights Reserved</p>
 	</div>
 </footer>

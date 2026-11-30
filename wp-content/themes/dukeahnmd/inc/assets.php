@@ -48,5 +48,40 @@ function dukeahnmd_enqueue_assets() {
 			'strategy'  => 'defer',
 		)
 	);
+
+	wp_enqueue_script(
+		'dukeahnmd-sticky-header',
+		get_theme_file_uri( '/assets/js/sticky-header.js' ),
+		array(),
+		dukeahnmd_asset_version( '/assets/js/sticky-header.js' ),
+		array(
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		)
+	);
+
+	wp_enqueue_script(
+		'dukeahnmd-accessibility',
+		get_theme_file_uri( '/assets/js/accessibility.js' ),
+		array(),
+		dukeahnmd_asset_version( '/assets/js/accessibility.js' ),
+		array(
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		)
+	);
+
+	if ( is_front_page() ) {
+		wp_enqueue_script(
+			'dukeahnmd-homepage-carousel',
+			get_theme_file_uri( '/assets/js/homepage-carousel.js' ),
+			array(),
+			dukeahnmd_asset_version( '/assets/js/homepage-carousel.js' ),
+			array(
+				'in_footer' => true,
+				'strategy'  => 'defer',
+			)
+		);
+	}
 }
 add_action( 'wp_enqueue_scripts', 'dukeahnmd_enqueue_assets' );

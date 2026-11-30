@@ -10,6 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 get_template_part( 'template-parts/footer/site-footer' );
+get_template_part( 'template-parts/accessibility/toolbar' );
 wp_footer();
 ?>
 </body>
