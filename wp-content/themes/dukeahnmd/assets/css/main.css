@@ -49,7 +49,10 @@ button, input, select, textarea { font: inherit; }
 	padding-left: 15px;
 }
 
-.site-header { position: sticky; top: 0; z-index: 100; }
+/* Reserve the expanded height; only the visible header content handles clicks. */
+.site-header { --header-brand-height: 151px; position: sticky; top: 0; z-index: 100; height: var(--header-expanded-height, auto); pointer-events: none; }
+.site-header__content { background: #fff; pointer-events: auto; }
+.admin-bar .site-header { top: 32px; }
 .contact-strip { min-height: 44px; color: #fff; background: var(--navy); }
 .contact-strip__inner { display: flex; min-height: 44px; align-items: center; justify-content: space-between; }
 .contact-strip p { margin: 0; font-size: 17px; font-weight: 500; line-height: 1.2; }
@@ -62,8 +65,8 @@ button, input, select, textarea { font: inherit; }
 .contact-strip__details a:hover { text-decoration: underline; }
 .contact-toggle { display: none; }
 
-.site-header__brand-row { display: flex; height: 151px; max-height: 151px; align-items: center; overflow: hidden; opacity: 1; transition: height .45s ease, max-height .45s ease, opacity .25s ease; }
-.site-header--compact .site-header__brand-row { height: 0; max-height: 0; opacity: 0; }
+.site-header__brand-row { display: flex; height: var(--header-brand-height); align-items: center; overflow: hidden; opacity: 1; visibility: visible; transition: height .35s ease, opacity .2s ease, visibility 0s; }
+.site-header--compact .site-header__brand-row { height: 0; opacity: 0; visibility: hidden; transition-delay: 0s, 0s, .35s; }
 .site-branding { display: flex; align-items: center; }
 .custom-logo-link { display: inline-block; }
 .custom-logo { width: 222px; height: 77px; object-fit: contain; }
@@ -290,7 +293,16 @@ html.accessibility-readable body { font-family: Arial, Helvetica, sans-serif; }
 	.insurances-column, .insurances-column:last-child { padding-right: 0; }
 }
 
+@media (max-width: 782px) {
+	.admin-bar .site-header { top: 46px; }
+}
+
+@media (max-width: 600px) {
+	.admin-bar .site-header { top: 0; }
+}
+
 @media (max-width: 767px) {
+	.site-header { height: auto; }
 	.contact-strip__inner { display: block; padding-top: 8px; padding-bottom: 8px; text-align: center; }
 	.contact-strip__identity { margin-bottom: 5px !important; }
 	.contact-strip__identity strong { display: block; }
@@ -352,6 +364,6 @@ html.accessibility-readable body { font-family: Arial, Helvetica, sans-serif; }
 
 @media (prefers-reduced-motion: reduce) {
 	html { scroll-behavior: auto; }
-	.site-header__brand-row { transition: none; }
+	.site-header__brand-row, .site-header--compact .site-header__brand-row { transition: none !important; }
 *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
