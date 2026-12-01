@@ -1,0 +1,86 @@
+{
+  "source": "https://dukeahnmd.com",
+  "categories": [
+    {
+      "source_id": 4,
+      "name": "En Español",
+      "slug": "en-espanol"
+    },
+    {
+      "source_id": 5,
+      "name": "Foot and Ankle",
+      "slug": "foot-and-ankle"
+    },
+    {
+      "source_id": 6,
+      "name": "General",
+      "slug": "general"
+    },
+    {
+      "source_id": 7,
+      "name": "Joint Diseases",
+      "slug": "joint-diseases"
+    },
+    {
+      "source_id": 1,
+      "name": "Orthopaedic Evaluation",
+      "slug": "orthopaedic-evaluation"
+    },
+    {
+      "source_id": 9,
+      "name": "Pediatrics",
+      "slug": "pediatrics"
+    },
+    {
+      "source_id": 10,
+      "name": "Sports Medicine",
+      "slug": "sports-medicine"
+    },
+    {
+      "source_id": 11,
+      "name": "Surgery and Total Joint Replacement",
+      "slug": "surgery-and-total-joint-replacement"
+    },
+    {
+      "source_id": 12,
+      "name": "Trauma",
+      "slug": "trauma"
+    },
+    {
+      "source_id": 13,
+      "name": "Your Hip",
+      "slug": "your-hip"
+    },
+    {
+      "source_id": 14,
+      "name": "Your Knee",
+      "slug": "your-knee"
+    },
+    {
+      "source_id": 15,
+      "name": "Your Shoulder",
+      "slug": "your-shoulder"
+    }
+  ],
+  "posts": [
+    {
+      "source_id": 57,
+      "source_url": "https://dukeahnmd.com/2016/12/01/comprension-de-la-cirugia-asistida-por-computadora-computer-assisted-surgery/",
+      "title": "Comprensión De La Cirugía Asistida Por Computadora (computer-assisted Surgery)",
+      "slug": "comprension-de-la-cirugia-asistida-por-computadora-computer-assisted-surgery",
+      "date": "2016-12-01T11:19:42",
+      "date_gmt": "2016-12-01T11:19:42",
+      "content": "\r\n<h3 class=\"wp-block-heading\">Un Gran Paso en el Reemplazo de Articulaciones</h3>\r\n\r\n\r\n\r\n<figure class=\"wp-block-image\"><img decoding=\"async\" src=\"http://dukeahnmd.idsil.in/wp-content/uploads/2024/08/UnGranPaso-img1.jpg\" alt=\"UnGranPaso-img1\" class=\"wp-image-1001\"/></figure>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">Si está leyendo este folleto, probablemente usted (o algún ser querido) está considerando o preparándose para una cirugía de reemplazo de articulaciones. Probablemente ha seguido varias terapias no quirúrgicas, las que incluyen medicamentos antiinflamatorios, inyecciones en la articulación y fisioterapia. Aun así, el dolor y el movimiento limitado pueden reprimirlo de realizar las actividades que solía hacer sin preocuparse.</p>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">Y ahora tenemos aún mejores noticias. Se han hecho enormes avances en lo que se refiere al reemplazo de articulaciones, lo que hace esta opción viable para una mayor cantidad de personas como nunca antes. Durante las últimas cuatro décadas, se ha demostrado que el reemplazo de articulaciones alivia el dolor articular agudo y restaura la función articular en más del 90% de los pacientes que se someten al procedimiento.*</p>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">Mientras lee, tome nota de todo lo que no comprenda. Su médico responderá con gusto sus preguntas para que se sienta cómodo y seguro con respecto al plan de tratamiento que ha elegido.</p>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\"><strong>Tecnología de Vanguardia<br></strong>Durante el procedimiento de reemplazo de articulaciones, su cirujano se esforzará para garantizar que todo esté alineado correctamente. El alineamiento preciso de los componentes de la cadera o de la rodilla es de suma importancia para el funcionamiento general de su nueva articulación<sup>1,2</sup> y también ayuda a que sienta la articulación saludable nuevamente y a que, en lo posible, el reemplazo de ésta dure más tiempo.</p>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\">La tecnología asistida por computadora ha hecho posible que su especialista ortopédico realice procedimientos de reemplazo de articulaciones con un nivel de exactitud tan preciso que puede mejorar los resultados de su cirugía.<sup>1</sup></p>\r\n\r\n\r\n\r\n<p class=\"wp-block-paragraph\"><strong>¿Cuáles son algunas de las razones por las que los cirujanos ortopédicos eligen la tecnología asistida por computadora?</strong></p>\r\n\r\n\r\n\r\n<ul class=\"wp-block-list\">\r\n<li>Le entrega a su cirujano datos completos acerca de su anatomía, con lo que se puede lograr una colocación más exacta del reemplazo articular.</li>\r\n\r\n\r\n\r\n<li>Le permite al cirujano planificar la cirugía con mayor exactitud, con un modelo parcial en tres dimensiones de su cadera o rodilla.<sup>2</sup></li>\r\n\r\n\r\n\r\n<li>Le entrega al cirujano control, información y la capacidad para corregir posibles errores durante la cirugía.<sup>1</sup></li>\r\n\r\n\r\n\r\n<li>Permite una mejor visualización de la anatomía, lo que es particularmente importante cuando se utilizan técnicas menos invasivas.</li>\r\n</ul>\r\n",
+      "category": "en-espanol",
+      "images": [
+        {
+          "original_url": "http://dukeahnmd.idsil.in/wp-content/uploads/2024/08/UnGranPaso-img1.jpg",
+          "recovered_url": "https://dukeahnmd.com/wp-content/uploads/2024/08/UnGranPaso-img1.jpg",
+          "file": "UnGranPaso-img1.jpg",
+          "alt": "UnGranPaso-img1",
+          "source_id": 1001
+        }
+      ]
+    }
+  ]
+}

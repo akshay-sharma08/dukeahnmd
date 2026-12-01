@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Return the published service links, videos, and patient education categories.
+ * Return the published service links and patient education videos.
  *
  * @return array<string, mixed>
  */
@@ -53,20 +53,6 @@ function dukeahnmd_specialized_services_content() {
 				'label' => 'Total Knee Replacement – 8 days post op',
 				'url'   => 'https://www.youtube.com/watch?v=QmmtISU7cS4&feature=youtu.be',
 			),
-		),
-		'categories' => array(
-			array( 'label' => 'En Español', 'slug' => 'en-espanol' ),
-			array( 'label' => 'Foot and Ankle', 'slug' => 'foot-and-ankle' ),
-			array( 'label' => 'General', 'slug' => 'general' ),
-			array( 'label' => 'Joint Diseases', 'slug' => 'joint-diseases' ),
-			array( 'label' => 'Orthopaedic Evaluation', 'slug' => 'orthopaedic-evaluation' ),
-			array( 'label' => 'Pediatrics', 'slug' => 'pediatrics' ),
-			array( 'label' => 'Sports Medicine', 'slug' => 'sports-medicine' ),
-			array( 'label' => 'Surgery and Total Joint Replacement', 'slug' => 'surgery-and-total-joint-replacement' ),
-			array( 'label' => 'Trauma', 'slug' => 'trauma' ),
-			array( 'label' => 'Your Hip', 'slug' => 'your-hip' ),
-			array( 'label' => 'Your Knee', 'slug' => 'your-knee' ),
-			array( 'label' => 'Your Shoulder', 'slug' => 'your-shoulder' ),
 		),
 	);
 }

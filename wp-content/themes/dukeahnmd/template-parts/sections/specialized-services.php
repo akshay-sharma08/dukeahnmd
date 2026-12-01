@@ -44,13 +44,7 @@ $content = isset( $args['content'] ) && is_array( $args['content'] ) ? $args['co
 					<?php endforeach; ?>
 				</ol>
 			</li>
-			<?php foreach ( $content['categories'] as $category ) : ?>
-				<?php
-				$category_term = get_term_by( 'slug', $category['slug'], 'category' );
-				$category_url  = $category_term && ! is_wp_error( $category_term ) ? get_category_link( $category_term->term_id ) : home_url( '/category/' . $category['slug'] . '/' );
-				?>
-				<li><a href="<?php echo esc_url( $category_url ); ?>"><?php echo esc_html( $category['label'] ); ?></a></li>
-			<?php endforeach; ?>
 		</ul>
+		<?php get_template_part( 'template-parts/sections/patient-education-categories' ); ?>
 	</section>
 </div>

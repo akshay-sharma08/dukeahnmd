@@ -22,6 +22,10 @@
 html { scroll-behavior: smooth; }
 
 body {
+	display: flex;
+	min-height: 100vh;
+	min-height: 100dvh;
+	flex-direction: column;
 	margin: 0;
 	color: var(--ink);
 	background: #fff;
@@ -30,6 +34,8 @@ body {
 	font-weight: 400;
 	line-height: 1.42857143;
 }
+
+body.admin-bar { min-height: calc(100vh - 32px); min-height: calc(100dvh - 32px); }
 
 img { display: block; max-width: 100%; height: auto; }
 
@@ -50,7 +56,7 @@ button, input, select, textarea { font: inherit; }
 }
 
 /* Reserve the expanded height; only the visible header content handles clicks. */
-.site-header { --header-brand-height: 151px; position: sticky; top: 0; z-index: 100; height: var(--header-expanded-height, auto); pointer-events: none; }
+.site-header { --header-brand-height: 151px; position: sticky; top: 0; z-index: 100; flex-shrink: 0; height: var(--header-expanded-height, auto); pointer-events: none; }
 .site-header__content { background: #fff; pointer-events: auto; }
 .admin-bar .site-header { top: 32px; }
 .contact-strip { min-height: 44px; color: #fff; background: var(--navy); }
@@ -100,7 +106,7 @@ button, input, select, textarea { font: inherit; }
 }
 .primary-menu a:hover, .primary-menu .current-menu-item > a, .primary-menu a[aria-current="page"] { color: #fff; background: var(--navy); text-decoration: none; }
 
-.site-main { min-height: 45vh; overflow-wrap: anywhere; }
+.site-main { flex: 1 0 auto; min-height: 45vh; overflow-wrap: anywhere; }
 .page-main { padding: 40px 0 60px; }
 .entry-title { line-height: 1.25; }
 .entry-content { overflow-wrap: anywhere; }
@@ -137,6 +143,25 @@ button, input, select, textarea { font: inherit; }
 .specialized-joint-group > span { display: block; }
 .specialized-video-group ol { margin-top: 12px; }
 .specialized-video-group ol li { margin-bottom: 13px; }
+.patient-education-page .interior-title-band h1 { font-size: calc(32px * var(--accessibility-scale, 1)); line-height: 1.1; }
+.patient-education-page .breadcrumbs { padding-right: 30px; }
+.patient-education-archive__container { min-height: 474px; padding: 60px 55px; }
+.patient-education-articles { padding-left: 0; }
+.patient-education-articles > li::before { border-color: var(--ink); color: var(--ink); }
+.patient-education-single .interior-title-band__inner { align-items: flex-start; gap: 30px; }
+.patient-education-single .interior-title-band h1,
+.patient-education-single .breadcrumbs { flex: 1; min-width: 0; }
+.patient-education-single .breadcrumbs { flex: 0 1 auto; max-width: calc(50% - 15px); padding-top: 10px; }
+.patient-education-single__container { padding-top: 60px; padding-bottom: 60px; }
+.patient-education-single .entry-content p { margin: 0 0 10px; }
+.patient-education-single .entry-content :is(h2, h3) { margin: 0 0 10px; padding: 8px 0 8px 22px; border-left: 2px solid #111; color: #111; font-size: calc(26px * var(--accessibility-scale, 1)); font-weight: 400; line-height: 1.1; }
+.patient-education-single .entry-content :is(h4, h5, h6) { margin: 10px 0; font-weight: 500; line-height: 1.1; }
+.patient-education-single .entry-content h4 { font-size: calc(22px * var(--accessibility-scale, 1)); }
+.patient-education-single .entry-content :is(h5, h6) { font-size: calc(18px * var(--accessibility-scale, 1)); }
+.patient-education-single .entry-content > :first-child { margin-top: 0; }
+.patient-education-single .entry-content ul { padding-left: 30px; }
+/* Legacy articles use a single-cell table for prose; let its text set the height. */
+.patient-education-single .entry-content table:has(.preview-content) { width: 100%; height: auto !important; }
 .physician-info-page__container { max-width: 1140px; padding: 65px 15px 40px; }
 .physician-info-grid { display: grid; grid-template-columns: 41.5% 58.5%; align-items: start; }
 .physician-info-profile, .physician-info-biography { min-width: 0; }
@@ -158,7 +183,7 @@ button, input, select, textarea { font: inherit; }
 .insurances-list li:last-child { margin-bottom: 0; }
 .insurances-list__check { position: absolute; top: .25em; left: 0; display: grid; width: 15px; height: 15px; place-items: center; border: 2px solid var(--ink); border-radius: 50%; color: var(--ink); font-size: 10px; font-weight: 700; line-height: 1; }
 .insurances-editor-content { overflow-wrap: anywhere; }
-.site-footer { min-height: 56px; padding: 15px 5px; color: #fff; background: #3a3a3a; text-align: center; }
+.site-footer { flex-shrink: 0; min-height: 56px; padding: 15px 5px; color: #fff; background: #3a3a3a; text-align: center; }
 .site-footer__inner { display: block; }
 .site-copyright { margin: 0; font-size: calc(18px * var(--accessibility-scale, 1)); line-height: 1.45; }
 .accessibility-widget { position: fixed; z-index: 1000; top: 32%; right: 0; font: 13px/1.4 Roboto, Arial, sans-serif; }
@@ -305,6 +330,7 @@ html.accessibility-readable body { font-family: Arial, Helvetica, sans-serif; }
 }
 
 @media (max-width: 782px) {
+	body.admin-bar { min-height: calc(100vh - 46px); min-height: calc(100dvh - 46px); }
 	.admin-bar .site-header { top: 46px; }
 }
 
@@ -358,6 +384,12 @@ html.accessibility-readable body { font-family: Arial, Helvetica, sans-serif; }
 	.interior-title-band__inner { flex-direction: column; align-items: center; text-align: center; }
 	.office-page__container { padding: 30px 15px 45px; }
 	.specialized-services-page__container { padding: 30px 15px 45px; }
+	.patient-education-archive__container { min-height: 45vh; padding: 30px 20px 45px; }
+	.patient-education-single__container { padding-top: 30px; padding-bottom: 45px; }
+	.patient-education-single .interior-title-band__inner { align-items: center; gap: 18px; }
+	.patient-education-single .breadcrumbs { max-width: 100%; padding-top: 0; }
+	.patient-education-page .breadcrumbs { padding-right: 0; }
+	.patient-education-page .interior-title-band h1 { font-size: calc(28px * var(--accessibility-scale, 1)); }
 	.physician-info-page__container { padding: 30px 15px 40px; }
 	.insurances-page__container { padding: 30px 15px 35px; }
 	.physician-info-identity { width: 100%; min-height: 0; padding: 0 0 16px; border-right: 0; border-bottom: 1px solid #aaa; }
